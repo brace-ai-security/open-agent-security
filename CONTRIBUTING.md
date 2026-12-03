@@ -59,7 +59,7 @@ Reuse existing OpenTelemetry conventions where you can, rather than inventing ne
 
 ## Licensing
 
-Contributions are licensed inbound as they are outbound. By contributing, you agree that contributions to code are released under the **Apache License 2.0** and contributions to documentation and framework content under **Creative Commons Attribution 4.0 (CC BY 4.0)**. The README's License section says which files are which. You keep credit, and the work stays open for reuse.
+Contributions are licensed inbound as they are outbound. By contributing, you agree that contributions to code, documentation, and framework content are released under the **Apache License 2.0**. You keep credit, and the work stays open for reuse.
 
 ## Status
 
@@ -73,4 +73,4 @@ Be kind and assume good faith. We share one goal: safer agent deployments. Criti
 
 ---
 
-Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.
+Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.

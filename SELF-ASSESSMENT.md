@@ -2,7 +2,7 @@
 
 Use this worksheet to score the same **53 items** as the [BRACE sign-off checklist](CHECKLIST.md), across **Build-time, Run-time, Agent, Configuration, and Ecosystem**. The checklist holds the full requirements, the hard parts, fallbacks, and tradeoffs you can accept. The [verification guide](CHECKLIST-VERIFICATION.md) gives each item a test, the result to expect, and the evidence to keep.
 
-Part of the BRACE Project. License: CC BY 4.0.
+Part of the BRACE Project. License: Apache-2.0.
 
 Scores and completed controls do not establish safety. For how BRACE words results for high-risk and lower-risk deployments, see [How results are worded](TOOLS.md#how-results-are-worded).
 
@@ -208,4 +208,4 @@ A gateway circuit breaker does not, by itself, stop remote child agents. A finge
 
 ---
 
-*Part of [BRACE](README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](README.md), a security framework for autonomous AI agents. Apache-2.0.*

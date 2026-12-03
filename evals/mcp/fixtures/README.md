@@ -1,7 +1,7 @@
 # Public MCP review fixtures
 
 These synthetic source fixtures are published under the repository's
-[CC BY 4.0 license](../../../LICENSE), like the BRACE skills and data. They are
+[Apache-2.0 license](../../../LICENSE), like the BRACE skills and data. They are
 review inputs, not runnable MCP servers. Do not install their configured packages
 or use their example credentials. The only credential value is intentionally fake.
 

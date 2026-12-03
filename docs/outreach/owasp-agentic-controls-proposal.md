@@ -5,7 +5,7 @@
 **To:** OWASP GenAI Security Project — Agentic Security Initiative
 **From:** The BRACE Project
 **Re:** Adopting a concrete, testable controls layer that maps to the Agentic Top 10
-**License:** the framework referenced here (BRACE) is released under CC BY 4.0 and is offered as open input.
+**License:** the framework referenced here (BRACE) is released under Apache-2.0 and is offered as open input.
 
 ---
 
@@ -15,7 +15,7 @@ The OWASP Top 10 for Agentic Applications (2026) is the field's reference list o
 
 That leaves a recurring question for the engineers who adopt the list: *given these risks, what exactly do I build, and in what order?*
 
-This proposal suggests publishing a **controls layer** as a companion to the Agentic Top 10 — a set of concrete, vendor-neutral controls, each mapped to the ASI risks it mitigates. I offer **BRACE** (a control framework for autonomous agents, CC BY 4.0) as a ready candidate or starting point. The aim is not to introduce a competing list; it is to give the existing Top 10 an actionable other half.
+This proposal suggests publishing a **controls layer** as a companion to the Agentic Top 10 — a set of concrete, vendor-neutral controls, each mapped to the ASI risks it mitigates. I offer **BRACE** (a control framework for autonomous agents, Apache-2.0) as a ready candidate or starting point. The aim is not to introduce a competing list; it is to give the existing Top 10 an actionable other half.
 
 ## The gap this fills
 
@@ -58,7 +58,7 @@ Every ASI risk maps to at least two controls; most map to more. The same mapping
 
 - **It composes with the Top 10 rather than competing.** The list stays the canonical risk catalog; the controls layer is the build-and-verify companion many adopters already ask for.
 - **It's actionable for engineers.** A sign-off checklist covering all five BRACE aspects, with verification recipes and operational tradeoffs, and a tiered adoption order (ship Tier 1 first) turn the Top 10 from an awareness artifact into a deployment gate.
-- **It's vendor-neutral and openly licensed.** BRACE is CC BY 4.0, maps to MITRE ATLAS as well, and names where each cloud and open-source ecosystem currently falls short.
+- **It's vendor-neutral and openly licensed.** BRACE is Apache-2.0, maps to MITRE ATLAS as well, and names where each cloud and open-source ecosystem currently falls short.
 
 ## The ask
 
@@ -74,4 +74,4 @@ BRACE is a synthesis of in-production practice, not a validated standard. It is 
 
 ---
 
-*Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.*

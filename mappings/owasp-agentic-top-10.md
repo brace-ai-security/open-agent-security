@@ -50,4 +50,4 @@ Item IDs refer to the [checklist](../CHECKLIST.md), most relevant first. An item
 - Recheck this mapping when OWASP publishes a new edition. Last checked 2026-11-26.
 
 ---
-*Part of [BRACE](../README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](../README.md), a security framework for autonomous AI agents. Apache-2.0.*

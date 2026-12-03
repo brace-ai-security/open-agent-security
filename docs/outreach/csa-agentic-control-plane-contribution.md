@@ -3,7 +3,7 @@
 **Contributor:** The BRACE Project
 **Date:** July 2026
 **For:** Cloud Security Alliance — AI Safety / AI Controls working groups; peer review of *Securing the Agentic Control Plane*, *Operationalizing the Agentic Control Plane: Integrating the Agentic Trust Framework*, and related agentic work.
-**License:** This contribution and the framework it references are offered under Creative Commons Attribution 4.0 (CC BY 4.0).
+**License:** This contribution and the framework it references are offered under Apache License 2.0 (Apache-2.0).
 
 ---
 
@@ -63,8 +63,8 @@ Paired with a **sign-off gate** (an accountable party attests the required contr
 
 > The BRACE Project (2026). *BRACE: A Unified Security Framework for Autonomous AI Agents.* https://braceframework.org
 
-BRACE is vendor-neutral, openly licensed (CC BY 4.0), and designed to compose with — not replace — CSA ATF/MAESTRO, NIST AI RMF, OWASP, and MITRE ATLAS. We would welcome the opportunity to contribute further.
+BRACE is vendor-neutral, openly licensed (Apache-2.0), and designed to compose with — not replace — CSA ATF/MAESTRO, NIST AI RMF, OWASP, and MITRE ATLAS. We would welcome the opportunity to contribute further.
 
 ---
 
-Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.
+Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.

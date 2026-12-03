@@ -12,7 +12,7 @@
     <rect x="935" y="200" width="145" height="230" rx="12"/>
     <rect x="965" y="230" width="85" height="170" rx="10"/>
   </g>
-  <text x="80" y="138" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="6" fill="#9fc4dd">OPEN FRAMEWORK · CC BY 4.0</text>
+  <text x="80" y="138" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="6" fill="#9fc4dd">OPEN FRAMEWORK · Apache-2.0</text>
   <text x="76" y="270" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="bold" fill="#ffffff">BRACE Framework</text>
   <text x="80" y="338" font-family="Helvetica, Arial, sans-serif" font-size="42" fill="#dce9f3">Security for autonomous AI agents</text>
   <text x="80" y="432" font-family="Helvetica, Arial, sans-serif" font-size="27" fill="#9fc4dd">Nine controls · three observability requirements · a sign-off checklist</text>

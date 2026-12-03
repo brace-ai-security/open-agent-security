@@ -29,4 +29,4 @@ Pick anything above, or open a new issue. The most useful contributions now are 
 
 ---
 
-Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.
+Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.

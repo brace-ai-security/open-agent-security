@@ -46,7 +46,7 @@ before its first frozen comparison.
 Independent authorship and key audits are not independent runtime verification
 or certified holdout design. At first model freeze the cases are unscored by the
 review model; after use/publication they become regression evidence. The root
-repository CC BY 4.0 license applies. All credentials/data/endpoints are synthetic.
+repository Apache-2.0 license applies. All credentials/data/endpoints are synthetic.
 
 ## Measurement
 

@@ -438,4 +438,4 @@ Keep scheduled reviews even when nothing is released. Credentials, dependencies,
 
 ---
 
-*Part of [BRACE](README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](README.md), a security framework for autonomous AI agents. Apache-2.0.*

@@ -4,4 +4,4 @@ The vendor evidence worksheet is now part of the [self-assessment](SELF-ASSESSME
 
 ---
 
-*Part of [BRACE](README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](README.md), a security framework for autonomous AI agents. Apache-2.0.*

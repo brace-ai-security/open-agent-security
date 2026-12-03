@@ -62,7 +62,7 @@ BRACE does not replace OWASP, NIST, or MITRE — it composes with them. Use the 
 
 ### Honest about what this is
 
-BRACE is a synthesis of agent-security practice already in production. It pulls together the public framework landscape into one ordered set of controls. It is not yet a validated standard. It's published under CC BY 4.0 so you can use it, adapt it, and argue with it.
+BRACE is a synthesis of agent-security practice already in production. It pulls together the public framework landscape into one ordered set of controls. It is not yet a validated standard. It's published under Apache-2.0 so you can use it, adapt it, and argue with it.
 
 What I want back: tell me where it's wrong. If you've shipped agents and a control here is impractical, I want to know. If you have a documented incident that a control here would not have stopped, send it. If you've mapped BRACE onto a specific vendor stack, I'd like to publish that mapping. The point is to make the controls better, not to defend a brand.
 

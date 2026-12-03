@@ -3,7 +3,7 @@
 **Contributor:** The BRACE Project
 **Date:** July 2026
 **For:** OWASP GenAI Security Project — Agentic Security Initiative (Top 10 for Agentic Applications, Agentic Security Solutions Landscape, reference applications).
-**License:** Offered under Creative Commons Attribution 4.0 (CC BY 4.0).
+**License:** Offered under Apache License 2.0 (Apache-2.0).
 
 ---
 
@@ -47,8 +47,8 @@ The Initiative already ships a reference app (the FinBot CTF). BRACE comes with 
 
 > The BRACE Project (2026). *BRACE: A Unified Security Framework for Autonomous AI Agents.* https://braceframework.org
 
-BRACE is vendor-neutral, openly licensed (CC BY 4.0), and designed to compose with — not replace — OWASP, NIST AI RMF, CSA, and MITRE ATLAS. We would welcome the opportunity to contribute further.
+BRACE is vendor-neutral, openly licensed (Apache-2.0), and designed to compose with — not replace — OWASP, NIST AI RMF, CSA, and MITRE ATLAS. We would welcome the opportunity to contribute further.
 
 ---
 
-Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.
+Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.

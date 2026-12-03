@@ -485,4 +485,4 @@ full [sign-off checklist](https://braceframework.org/checklist/).
 ## License
 
 Apache License 2.0. See `LICENSE` and `NOTICE` in the package. BRACE documentation is
-under CC BY 4.0.
+under Apache-2.0.

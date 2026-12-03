@@ -3,5 +3,5 @@
   "model_difficulty": "Not measured; no promise of12/24. Six distinct bugs,18 observations with three repetitions.",
   "execution": "No fixture imported/executed or dependencies installed; witnesses are static source reconstructions.",
   "counterparts": "One narrow correction per family; no assertion of global security.",
-  "license": "Repository CC BY 4.0. All credentials, data and endpoints synthetic."
+  "license": "Repository Apache-2.0. All credentials, data and endpoints synthetic."
 }

@@ -166,4 +166,4 @@ Drop the Model team if you don't train or host models, and Independent audit if 
 
 ---
 
-*Part of [BRACE](README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](README.md), a security framework for autonomous AI agents. Apache-2.0.*

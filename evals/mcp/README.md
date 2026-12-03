@@ -79,7 +79,7 @@ It is a regression/retest after observed failures, **not a new holdout evaluatio
 Finding scores (`score`) and tool compatibility (`policy_violations`) remain
 separate in every run: a blocked unavailable-tool attempt does not erase correct
 security findings. No failed first-campaign record is overwritten or excluded.
-Publish fixtures and keys after grading, under the repository's CC BY 4.0 license;
+Publish fixtures and keys after grading, under the repository's Apache-2.0 license;
 the synthetic credential is intentionally fake. Future independent qualification
 requires new holdouts rather than claiming these published tests are unseen.
 

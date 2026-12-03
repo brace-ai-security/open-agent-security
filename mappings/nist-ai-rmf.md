@@ -137,4 +137,4 @@ BRACE does not address CBRN Information or Capabilities; Confabulation; Dangerou
 - 600-1 names one risk "Harmful Bias or Homogenization" in its list and "Harmful Bias and Homogenization" in its section heading. This page uses the list name.
 
 ---
-*Part of [BRACE](../README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](../README.md), a security framework for autonomous AI agents. Apache-2.0.*

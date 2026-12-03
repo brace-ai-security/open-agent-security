@@ -51,4 +51,4 @@ Item IDs refer to the [checklist](../CHECKLIST.md), most relevant first. An item
 - Only items with a Pass result count. A Gap, an accepted risk, or an N/A gives no coverage.
 
 ---
-*Part of [BRACE](../README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](../README.md), a security framework for autonomous AI agents. Apache-2.0.*

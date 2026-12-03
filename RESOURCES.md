@@ -331,4 +331,4 @@ Related open work on building AI-augmented software safely and measurably — by
 
 ---
 
-*Part of [BRACE](README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](README.md), a security framework for autonomous AI agents. Apache-2.0.*

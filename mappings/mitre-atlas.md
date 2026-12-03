@@ -368,4 +368,4 @@ The tactic rows add up to 243, not 221, because 16 techniques sit under more tha
 - ATLAS changes often. v2026.10 added 18 technique and sub-technique IDs, renamed AML.T0005 and AML.T0010 and their sub-techniques, and replaced five older IDs (AML.T0024.000 to .002, AML.T0056, AML.T0057) with the new AML.T0135 to AML.T0137, AML.T0144 and AML.T0085.002 to .003 entries. Recheck this mapping on each new ATLAS release. Last checked 2026-11-26. The 2026-11-26 review of the new rows against the v2026.10 technique descriptions changed item picks for AML.T0142 (B12 added, R01 dropped) and AML.T0138 (E11 and B12 added); no coverage rating changed.
 
 ---
-*Part of [BRACE](../README.md), a security framework for autonomous AI agents. CC BY 4.0.*
+*Part of [BRACE](../README.md), a security framework for autonomous AI agents. Apache-2.0.*

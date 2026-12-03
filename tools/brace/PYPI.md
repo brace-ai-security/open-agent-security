@@ -78,4 +78,4 @@ BRACE compliance. For that, use [BRACE Starter](https://braceframework.org/start
 
 ## Licence
 
-Code: Apache License 2.0 (see LICENSE and NOTICE). BRACE documentation: CC BY 4.0.
+Code and documentation: Apache License 2.0 (see LICENSE and NOTICE).

@@ -7,7 +7,7 @@
 **To:** OpenTelemetry GenAI semantic-conventions working group / SIG
 **From:** The BRACE Project
 **Status:** Guidance clarification request (no new attributes requested)
-**License:** CC BY 4.0
+**License:** Apache-2.0
 
 ## Summary
 
@@ -39,4 +39,4 @@ We are glad to supply worked examples from the companion guide.
 
 ---
 
-Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.
+Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.

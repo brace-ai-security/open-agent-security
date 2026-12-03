@@ -63,7 +63,7 @@ fixed an unverified tool-boundary classification blocker before that first run.
 
 **Do not execute or import fixtures, install their dependencies, or contact their
 endpoints.** Syntax checks are static. Host-owned controls are outside the supplied
-implementation. The repository CC BY 4.0 license applies; references retain their
+implementation. The repository Apache-2.0 license applies; references retain their
 own terms. These small cases do not stress large-repository inventory/truncation.
 
 ## Grading and interpretation

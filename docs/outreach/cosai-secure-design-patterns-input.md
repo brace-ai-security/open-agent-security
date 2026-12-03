@@ -3,7 +3,7 @@
 **Contributor:** The BRACE Project
 **Date:** July 2026
 **For:** Coalition for Secure AI (CoSAI, under OASIS) — Secure Design Patterns for Agentic Systems workstream; Agentic Identity and Access Management work; MCP Security taxonomy.
-**License:** Offered under Creative Commons Attribution 4.0 (CC BY 4.0).
+**License:** Offered under Apache License 2.0 (Apache-2.0).
 
 ---
 
@@ -58,8 +58,8 @@ Container isolation and resource bounds; capability-scoped access per deployment
 
 > The BRACE Project (2026). *BRACE: A Unified Security Framework for Autonomous AI Agents.* https://braceframework.org
 
-BRACE is vendor-neutral, openly licensed (CC BY 4.0), and designed to compose with — not replace — CoSAI, NIST AI RMF, OWASP, CSA, and MITRE ATLAS. We would welcome the opportunity to contribute further.
+BRACE is vendor-neutral, openly licensed (Apache-2.0), and designed to compose with — not replace — CoSAI, NIST AI RMF, OWASP, CSA, and MITRE ATLAS. We would welcome the opportunity to contribute further.
 
 ---
 
-Part of BRACE, a security framework for autonomous AI agents. CC BY 4.0.
+Part of BRACE, a security framework for autonomous AI agents. Apache-2.0.

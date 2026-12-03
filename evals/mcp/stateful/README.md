@@ -104,5 +104,5 @@ These design references are kept outside the reviewer reference packet.
 
 **Never execute/import fixture code, run its tests/launchers, install dependencies
 or connect to endpoints.** Python AST, JSON and TOML parsing and trusted harness
-validation are allowed. Repository CC BY 4.0 applies. Credentials/data are fake.
+validation are allowed. Repository Apache-2.0 applies. Credentials/data are fake.
 No deployment verdict follows from any result.

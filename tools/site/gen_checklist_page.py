@@ -804,7 +804,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 @@TAIL@@
 </main>
 
-<footer><div class="wrap">The BRACE Framework · <a href="/">braceframework.org</a> · Content CC BY 4.0 · Code Apache-2.0. <span class="noprint">Your statuses and notes are stored only in this browser.</span></div></footer>
+<footer><div class="wrap">The BRACE Framework · <a href="/">braceframework.org</a> · Apache-2.0. <span class="noprint">Your statuses and notes are stored only in this browser.</span></div></footer>
 
 <script>
 (function(){

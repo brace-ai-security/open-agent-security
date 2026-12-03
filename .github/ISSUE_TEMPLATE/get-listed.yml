@@ -47,5 +47,5 @@ body:
     attributes:
       label: Consent
       options:
-        - label: I'm OK with this listing being public, under CC BY 4.0.
+        - label: I'm OK with this listing being public, under Apache-2.0.
           required: true

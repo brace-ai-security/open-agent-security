@@ -207,9 +207,6 @@ To cite BRACE, use [`CITATION.cff`](CITATION.cff), or reference this repository 
 
 ## License
 
-BRACE uses two licences:
+All first-party BRACE material is licensed under the **[Apache License 2.0](LICENSE)**, including the checklist, framework content, documentation, mappings, website, images, skills, and code.
 
-- **Code: [Apache License 2.0](LICENSE).** Everything under `tools/`, the scripts under `skills/`, `action.yml`, `action/`, `.github/`, the tests, the site generators, and all `*.py` files and `*.yml` workflow and Action files.
-- **Documentation and framework content: [CC BY 4.0](LICENSE-docs).** `CHECKLIST*.md` and the other Markdown documents, `mappings/`, the text of the site pages, and images.
-
-See [NOTICE](NOTICE). Use it, adapt it, and build on it. Just credit the source.
+Third-party material retains its original license and attribution. See [NOTICE](NOTICE). Previously distributed material remains available under the terms on which it was originally released. Historical evaluation snapshots retain their original license labels as part of the experimental record.

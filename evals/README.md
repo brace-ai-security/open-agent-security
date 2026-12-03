@@ -110,7 +110,7 @@ citation omissions prompted a source table. All iterations are retained.
 These are four fixtures in two paired HTTP/stdio families, retested after repair.
 This is bounded regression evidence, not a fresh holdout, general qualification,
 current-advisory discovery test or live MCP assessment. The fixtures and keys are
-public under CC BY 4.0; future qualification needs fresh cases.
+public under Apache-2.0; future qualification needs fresh cases.
 
 The subsequent [public-product source exercise](field-reviews/2026-10-23/README.md)
 ran the repaired skill on Notion, GitHub and Stripe's open adapter. Follow-up
