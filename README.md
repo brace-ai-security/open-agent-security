@@ -209,4 +209,4 @@ To cite BRACE, use [`CITATION.cff`](CITATION.cff), or reference this repository 
 
 All first-party BRACE material is licensed under the **[Apache License 2.0](LICENSE)**, including the checklist, framework content, documentation, mappings, website, images, skills, and code.
 
-Third-party material retains its original license and attribution. See [NOTICE](NOTICE). Previously distributed material remains available under the terms on which it was originally released. Historical evaluation snapshots retain their original license labels as part of the experimental record.
+Third-party material retains its original license and attribution. See [NOTICE](NOTICE). Previously distributed material remains available under the terms on which it was originally released. This license also applies to first-party archived evaluation material. Its historical license labels are preserved solely as part of the experimental record and are superseded for current licensing by [LICENSE](LICENSE) and [NOTICE](NOTICE).
