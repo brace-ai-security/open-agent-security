@@ -21,4 +21,8 @@
   <url><loc>https://braceframework.org/mappings/mitre-atlas/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://braceframework.org/mappings/owasp-agentic-top-10/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://braceframework.org/mappings/owasp-mcp-top-10/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://braceframework.org/adapting/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://braceframework.org/adoption-example/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://braceframework.org/security-measurement/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://braceframework.org/local-checklist-template/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

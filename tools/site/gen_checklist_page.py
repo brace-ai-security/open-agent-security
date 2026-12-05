@@ -48,12 +48,14 @@ def rewrite_link(target: str) -> str | None:
         return target
     while target.startswith("../"):
         target = target[3:]
-    m = re.match(r"(CHECKLIST|CHECKLIST-VERIFICATION|SELF-ASSESSMENT|otel-conventions|VENDOR-MATRIX|SOURCE-REVIEW"
+    m = re.match(r"(CHECKLIST|CHECKLIST-VERIFICATION|SELF-ASSESSMENT|otel-conventions|VENDOR-MATRIX|SOURCE-REVIEW|ADAPTING-BRACE|ADOPTION-EXAMPLE|SECURITY-MEASUREMENT|LOCAL-CHECKLIST-TEMPLATE"
                  r"|mappings/nist-ai-rmf|mappings/iso-iec-42001|mappings/mitre-atlas|mappings/owasp-agentic-top-10|mappings/owasp-mcp-top-10)\.md(?:#(.*))?$", target)
     if m:
         page = {"CHECKLIST": "/checklist/", "CHECKLIST-VERIFICATION": "/verification/",
                 "SELF-ASSESSMENT": "/self-assessment/", "otel-conventions": "/otel-conventions/",
                 "VENDOR-MATRIX": "/vendor-matrix/", "SOURCE-REVIEW": "/source-review/",
+                "ADAPTING-BRACE": "/adapting/", "ADOPTION-EXAMPLE": "/adoption-example/",
+                "SECURITY-MEASUREMENT": "/security-measurement/", "LOCAL-CHECKLIST-TEMPLATE": "/local-checklist-template/",
                 "mappings/nist-ai-rmf": "/mappings/nist-ai-rmf/", "mappings/iso-iec-42001": "/mappings/iso-iec-42001/",
                 "mappings/mitre-atlas": "/mappings/mitre-atlas/",
                 "mappings/owasp-agentic-top-10": "/mappings/owasp-agentic-top-10/",
@@ -477,9 +479,12 @@ def render_tail(name: str, lines: list[str]) -> str:
 def render(doc: dict) -> str:
     ids = [it["id"] for a in doc["aspects"] for g in a["groups"] for it in g["items"]]
     extras = {"recipes": load_recipes(ids), "roles": load_roles(ids), "guides": guide_anchors()}
+    # The first paragraph introduces the checklist in the hero.
+    preamble = "\n".join(doc["preamble"]).strip()
+    provenance, _, opening_notes = preamble.partition("\n\n")
     # The opening notes (high-risk note, when to run it, two kinds of trouble) live in the
     # "How to use" panel, ahead of its numbered steps.
-    intro_html = blocks(doc["preamble"]).replace("<p><strong>High-risk deployments:</strong>",
+    intro_html = blocks(opening_notes.splitlines()).replace("<p><strong>High-risk deployments:</strong>",
                                                  '<p class="callout"><strong>High-risk deployments:</strong>', 1)
     howto_name, howto_lines = doc["howto"]
     toc = "".join(f'<a href="#{ASPECTS[a["letter"]].lower()}" class="chip-{a["letter"]}"><b>{a["letter"]}</b> {ASPECTS[a["letter"]]}'
@@ -493,6 +498,7 @@ def render(doc: dict) -> str:
     return (TEMPLATE
             .replace("@@TITLE@@", html.escape(doc["title"]))
             .replace("@@TOTAL@@", str(doc["count"]))
+            .replace("@@PROVENANCE@@", inline(provenance))
             .replace("@@INTRO@@", intro_html)
             .replace("@@HOWTO_NAME@@", inline(howto_name))
             .replace("@@HOWTO@@", blocks(howto_lines))
@@ -758,6 +764,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <p class="eyebrow">BRACE · Sign-off checklist</p>
     <h1>@@TITLE@@</h1>
     <p class="lede">Welcome. These @@TOTAL@@ checks help your team see how well an AI agent is protected, one plain question at a time.</p>
+    <p class="lede">@@PROVENANCE@@</p>
     <a class="start" href="#build-time">Start here: the top 3 in each area <span aria-hidden="true">→</span></a>
   </div>
 </header>

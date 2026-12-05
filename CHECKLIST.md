@@ -1,5 +1,7 @@
 # BRACE sign-off checklist
 
+This checklist synthesizes security risks and guidance from OWASP, NIST, MITRE ATLAS and industry practice into practical, verifiable controls for AI agents.
+
 Use this checklist to record the controls, gaps and unknowns found for an AI agent. It covers all five BRACE aspects: **Build-time, Run-time, Agent, Configuration, and Ecosystem**.
 
 **High-risk deployments:** when stakes or autonomy are high, BRACE reports what was checked, what was found, what was not found and what remains unverified. It does not issue a GO/NO-GO deployment verdict. A report with no identified gaps is not proof of safety. Accountable people own the deployment decision. Any rollout should start with small, bounded exposure, close monitoring, explicit stop conditions and tested recovery, with human review before each expansion. The release policy and priorities below are BRACE judgments, not government endorsement of high-risk agent use.

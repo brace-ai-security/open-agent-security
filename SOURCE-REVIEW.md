@@ -201,6 +201,8 @@ Incident evidence added 2026-11-26 (brace-dgo.2). Each is vendor- or researcher-
 
 ## Review coverage: all 53 items
 
+Look up a checklist item by its stable ID. The related S-number references identify guidance and incident evidence in the primary control references above. The website also shows the reference titles alongside each item. For broader standard-to-item mappings, see [OWASP Agentic Top 10](mappings/owasp-agentic-top-10.md), [NIST AI RMF](mappings/nist-ai-rmf.md), [MITRE ATLAS](mappings/mitre-atlas.md), [OWASP MCP Top 10](mappings/owasp-mcp-top-10.md) and [ISO/IEC 42001](mappings/iso-iec-42001.md). These mappings represent BRACE’s assessment of the relationships.
+
 Each row records the practical issue checked or clarified. An unchanged item means no design correction was identified in this review; it does not mean an implementation has passed. Use the linked verification guide for procedures and expected evidence.
 
 | Item | Related guidance | Practical review conclusion |

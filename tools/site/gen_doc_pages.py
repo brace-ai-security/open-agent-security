@@ -21,6 +21,19 @@ import gen_checklist_page as base  # noqa: E402  (shared markdown, links and ite
 
 ROOT = base.ROOT
 PAGES = [
+    {"src": ROOT / "ADOPTION-EXAMPLE.md", "out": ROOT / "adoption-example" / "index.html",
+     "path": "/adoption-example/", "crumb": "Adoption example", "eyebrow": "BRACE · Worked example",
+     "desc": "An illustrative organization adopts, measures and extends BRACE across five stages.", "cards": False},
+    {"src": ROOT / "SECURITY-MEASUREMENT.md", "out": ROOT / "security-measurement" / "index.html",
+     "path": "/security-measurement/", "crumb": "Security measurement", "eyebrow": "BRACE · Measurement",
+     "desc": "Define metrics, measure baseline controls and evaluate local changes.", "cards": False},
+    {"src": ROOT / "LOCAL-CHECKLIST-TEMPLATE.md", "out": ROOT / "local-checklist-template" / "index.html",
+     "path": "/local-checklist-template/", "crumb": "Local checklist template", "eyebrow": "BRACE · Local extensions",
+     "desc": "A reusable template for documenting organization-specific security requirements.", "cards": False},
+    {"src": ROOT / "ADAPTING-BRACE.md", "out": ROOT / "adapting" / "index.html",
+     "path": "/adapting/", "crumb": "Adapting BRACE", "eyebrow": "BRACE · Continuous improvement",
+     "desc": "Five steps to adopt BRACE, measure a baseline, understand local risks, adapt protections and measure their impact.",
+     "cards": False},
     {"src": ROOT / "ANTI-PATTERNS.md", "out": ROOT / "anti-patterns" / "index.html",
      "path": "/anti-patterns/", "crumb": "Anti-patterns", "eyebrow": "BRACE · Agent security anti-patterns",
      "desc": "The setups that most often turn an AI agent into a security incident, and what to do instead.",
@@ -132,6 +145,32 @@ def labelled_tables(body: str) -> str:
     return re.sub(r"<table>.*?</table>", table, body, flags=re.S)
 
 
+def source_coverage(lines: list[str], references: list[str], names: dict[str, str]) -> list[str]:
+    """Expand the existing coverage table with titles from its own source inventory."""
+    labels = {}
+    for line in references:
+        match = re.match(r"^- \*\*(S\d+):\*\* \[([^\]]+)\]", line)
+        if match:
+            labels[match[1]] = match[2]
+    seen = set()
+    expanded = []
+    for line in lines:
+        match = re.fullmatch(r"\| ([BRACE]\d{2}) \| (S\d+(?: S\d+)*) \| (.*) \|", line)
+        if not match:
+            expanded.append(line)
+            continue
+        item, refs, conclusion = match.groups()
+        ref_ids = refs.split()
+        if item not in names or item in seen or any(ref not in labels for ref in ref_ids):
+            raise DocError(f"Invalid source-review coverage row: {item}")
+        seen.add(item)
+        guidance = "; ".join(f"{ref} — {labels[ref]}" for ref in ref_ids)
+        expanded.append(f"| {item} — {names[item]} | {guidance} | {conclusion} |")
+    if seen != set(names):
+        raise DocError(f"Source-review coverage missing items: {', '.join(sorted(set(names) - seen))}")
+    return expanded
+
+
 def render(cfg: dict, names: dict[str, str]) -> str:
     title, pre, secs = split(cfg["src"].read_text(encoding="utf-8"))
     parts, toc = [], []
@@ -140,6 +179,9 @@ def render(cfg: dict, names: dict[str, str]) -> str:
         m = re.match(r"^([BRACE]) — ", name)
         letter = m.group(1) if m else ""
         aspect = f' data-aspect="{letter}"' if letter else ""
+        if cfg["path"] == "/source-review/" and name == "Review coverage: all 53 items":
+            references = dict(secs)["Primary control references"]
+            lines = source_coverage(lines, references, names)
         body = recipe_cards(lines, names) if cfg["cards"] and letter else base.blocks(lines)
         badge = f'<span class="aletter" aria-hidden="true">{letter}</span>' if letter else ""
         parts.append(f'<section class="doc" id="{slug}"{aspect}><div class="dhead">{badge}<h2>{base.inline(name)}</h2></div>\n{body}\n</section>')

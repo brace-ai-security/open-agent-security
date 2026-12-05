@@ -18,6 +18,11 @@ BRACE answers a practical question: which concrete controls keep an autonomous A
 
 ## Core documents
 
+- [Adapting BRACE for your organization](https://braceframework.org/adapting/): A five-stage adoption and continuous improvement cycle, from a bounded baseline deployment to measuring custom checklists, skills and layered protections.
+- [Worked adoption example](https://braceframework.org/adoption-example/): Illustrative baseline, risk survey, extensions and follow-up measurements.
+- [Security measurement guide](https://braceframework.org/security-measurement/): Definitions and evidence for measuring control and review-skill impact.
+- [Local checklist template](https://braceframework.org/local-checklist-template/): Reusable organization-specific requirements format.
+
 - [Agent security anti-patterns](https://braceframework.org/ANTI-PATTERNS.md): Twenty-three common setups that turn AI agents into security incidents (permission checks turned off, unpinned MCP servers, the lethal combination, prompt-only guardrails and more), why each fails and what to do instead. Fourteen are detected by `uvx open-agent-security .`.
 - [BRACE Starter](https://braceframework.org/STARTER.md): Ten checks before an agent touches anything real, for small teams and first agents.
 - [Sign-off checklist](https://braceframework.org/CHECKLIST.md): The 53-item evidence review across all five aspects, with Blocker, Required and Detection gates, top-three picks per aspect, fallbacks, acceptable tradeoffs, evidence, and a sign-off record.

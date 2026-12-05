@@ -189,6 +189,10 @@ To cite BRACE, use [`CITATION.cff`](CITATION.cff), or reference this repository 
 
 | File | What it is |
 |------|------------|
+| [ADAPTING-BRACE.md](ADAPTING-BRACE.md) | Five-stage process for adopting, measuring, and extending BRACE for your organization. |
+| [ADOPTION-EXAMPLE.md](ADOPTION-EXAMPLE.md) | Fictional organization applying the five-stage adoption process. |
+| [SECURITY-MEASUREMENT.md](SECURITY-MEASUREMENT.md) | Measurement definitions and approaches for evaluating baseline and adapted controls. |
+| [LOCAL-CHECKLIST-TEMPLATE.md](LOCAL-CHECKLIST-TEMPLATE.md) | Reusable format for local risk-linked checklist extensions. |
 | [CHECKLIST.md](CHECKLIST.md) | The 53-item sign-off review, with what is hard, fallbacks, and tradeoffs. |
 | [SOURCE-REVIEW.md](SOURCE-REVIEW.md) | Dated source review covering all 53 items, with sources and the limits of what was checked. |
 | [CHECKLIST-VERIFICATION.md](CHECKLIST-VERIFICATION.md) | A test, expected result, and evidence for every checklist item, plus model and training provenance fields. |
