@@ -201,7 +201,7 @@ Incident evidence added 2026-11-26 (brace-dgo.2). Each is vendor- or researcher-
 
 ## Review coverage: all 53 items
 
-Look up a checklist item by its stable ID. The related S-number references identify guidance and incident evidence in the primary control references above. The website also shows the reference titles alongside each item. For broader standard-to-item mappings, see [OWASP Agentic Top 10](mappings/owasp-agentic-top-10.md), [NIST AI RMF](mappings/nist-ai-rmf.md), [MITRE ATLAS](mappings/mitre-atlas.md), [OWASP MCP Top 10](mappings/owasp-mcp-top-10.md) and [ISO/IEC 42001](mappings/iso-iec-42001.md). These mappings represent BRACE’s assessment of the relationships.
+Look up a checklist item by its stable ID. The related S-number references identify guidance and incident evidence in the primary control references above. The website also shows the reference titles alongside each item. For broader standard-to-item mappings, see [OWASP Agentic Top 10](mappings/owasp-agentic-top-10.md), [NIST AI RMF](mappings/nist-ai-rmf.md), [MITRE ATLAS](mappings/mitre-atlas.md), [OWASP MCP Top 10](mappings/owasp-mcp-top-10.md) and [ISO/IEC 42001](https://www.iso.org/standard/81230.html) ([BRACE ISO mapping](mappings/iso-iec-42001.md)). These mappings represent BRACE’s assessment of the relationships.
 
 Each row records the practical issue checked or clarified. An unchanged item means no design correction was identified in this review; it does not mean an implementation has passed. Use the linked verification guide for procedures and expected evidence.
 
@@ -252,8 +252,8 @@ Each row records the practical issue checked or clarified. An unchanged item mea
 | E08 | S1 S3 S27 S70 | Exercise privilege escalation through a peer; delegation must not bypass the caller’s authorization. |
 | E09 | S1 | Prove the stop reaches remote descendants, queues, credentials, and retries within the chosen budget. |
 | E01 | S1 S15 | Assign platform and team responsibilities; an upstream product claim is not implementation evidence. |
-| E02 | S1 S8 S9 S20 S31 S63 S64 S66 S73 | Pin observable artifacts, assess maintenance, and record remote implementation limitations. |
-| E03 | S4 S16 S19 S20 S46 S66 S73 | Metadata fingerprints detect metadata changes; they cannot attest hidden remote code. |
+| E02 | S1 S8 S9 S20 S31 S62 S63 S64 S66 S73 | Pin observable artifacts, assess maintenance, and record remote implementation limitations. |
+| E03 | S4 S16 S19 S20 S46 S62 S64 S66 S73 | Metadata fingerprints detect metadata changes; they cannot attest hidden remote code. |
 | E04 | S2 S4 S19 S20 S49 S53 | Scan metadata with a failure policy; scanners have false positives and evasion limits. |
 | E05 | S3 S4 S19 | Bind server identity plus tool name; names alone do not establish provenance. |
 | E07 | S1 S6 S20 S70 | Authenticate, authorize, validate, and prevent replay of action-bearing peer messages. |

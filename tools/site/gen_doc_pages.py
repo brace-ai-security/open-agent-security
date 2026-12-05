@@ -21,56 +21,47 @@ import gen_checklist_page as base  # noqa: E402  (shared markdown, links and ite
 
 ROOT = base.ROOT
 PAGES = [
-    {"src": ROOT / "ADOPTION-EXAMPLE.md", "out": ROOT / "adoption-example" / "index.html",
-     "path": "/adoption-example/", "crumb": "Adoption example", "eyebrow": "BRACE · Worked example",
+    {"src": ROOT / "ADOPTION-EXAMPLE.md", "crumb": "Adoption example", "eyebrow": "BRACE · Worked example",
      "desc": "An illustrative organization adopts, measures and extends BRACE across five stages.", "cards": False},
-    {"src": ROOT / "SECURITY-MEASUREMENT.md", "out": ROOT / "security-measurement" / "index.html",
-     "path": "/security-measurement/", "crumb": "Security measurement", "eyebrow": "BRACE · Measurement",
+    {"src": ROOT / "SECURITY-MEASUREMENT.md", "crumb": "Security measurement", "eyebrow": "BRACE · Measurement",
      "desc": "Define metrics, measure baseline controls and evaluate local changes.", "cards": False},
-    {"src": ROOT / "LOCAL-CHECKLIST-TEMPLATE.md", "out": ROOT / "local-checklist-template" / "index.html",
-     "path": "/local-checklist-template/", "crumb": "Local checklist template", "eyebrow": "BRACE · Local extensions",
+    {"src": ROOT / "LOCAL-CHECKLIST-TEMPLATE.md", "crumb": "Local checklist template", "eyebrow": "BRACE · Local extensions",
      "desc": "A reusable template for documenting organization-specific security requirements.", "cards": False},
-    {"src": ROOT / "ADAPTING-BRACE.md", "out": ROOT / "adapting" / "index.html",
-     "path": "/adapting/", "crumb": "Adapting BRACE", "eyebrow": "BRACE · Continuous improvement",
+    {"src": ROOT / "ADAPTING-BRACE.md", "crumb": "Adapting BRACE", "eyebrow": "BRACE · Continuous improvement",
      "desc": "Five steps to adopt BRACE, measure a baseline, understand local risks, adapt protections and measure their impact.",
      "cards": False},
-    {"src": ROOT / "ANTI-PATTERNS.md", "out": ROOT / "anti-patterns" / "index.html",
-     "path": "/anti-patterns/", "crumb": "Anti-patterns", "eyebrow": "BRACE · Agent security anti-patterns",
+    {"src": ROOT / "ANTI-PATTERNS.md", "crumb": "Anti-patterns", "eyebrow": "BRACE · Agent security anti-patterns",
      "desc": "The setups that most often turn an AI agent into a security incident, and what to do instead.",
      "cards": False},
-    {"src": ROOT / "STARTER.md", "out": ROOT / "starter" / "index.html",
-     "path": "/starter/", "crumb": "Starter", "eyebrow": "BRACE · Starter",
+    {"src": ROOT / "STARTER.md", "crumb": "Starter", "eyebrow": "BRACE · Starter",
      "desc": "Ten checks before an AI agent touches anything real.", "cards": False},
-    {"src": ROOT / "CHECKLIST-VERIFICATION.md", "out": ROOT / "verification" / "index.html",
-     "path": "/verification/", "crumb": "Verification guide", "eyebrow": "BRACE · Verification guide",
+    {"src": ROOT / "CHECKLIST-VERIFICATION.md", "crumb": "Verification guide", "eyebrow": "BRACE · Verification guide",
      "desc": "A test, the expected result and the evidence to keep for each of the 53 BRACE checklist items.",
      "cards": True},
-    {"src": ROOT / "SELF-ASSESSMENT.md", "out": ROOT / "self-assessment" / "index.html",
-     "path": "/self-assessment/", "crumb": "Self-assessment", "eyebrow": "BRACE · Self-assessment",
+    {"src": ROOT / "SELF-ASSESSMENT.md", "crumb": "Self-assessment", "eyebrow": "BRACE · Self-assessment",
      "desc": "Score the 53 BRACE checklist items for a deployment or a vendor, and the evidence to request from a vendor.",
      "cards": False},
-    {"src": ROOT / "otel-conventions.md", "out": ROOT / "otel-conventions" / "index.html",
-     "path": "/otel-conventions/", "crumb": "OpenTelemetry conventions", "eyebrow": "BRACE · OpenTelemetry conventions",
+    {"src": ROOT / "otel-conventions.md", "crumb": "OpenTelemetry conventions", "eyebrow": "BRACE · OpenTelemetry conventions",
      "desc": "The proposed agent.* OpenTelemetry attributes for agent identity and provenance.", "cards": False},
-    {"src": ROOT / "SOURCE-REVIEW.md", "out": ROOT / "source-review" / "index.html",
-     "path": "/source-review/", "crumb": "Source review", "eyebrow": "BRACE · Source review",
+    {"src": ROOT / "SOURCE-REVIEW.md", "crumb": "Source review", "eyebrow": "BRACE · Source review",
      "desc": "How BRACE's recommendations were checked against current sources, and the limits of that review.", "cards": False},
-    {"src": ROOT / "mappings" / "nist-ai-rmf.md", "out": ROOT / "mappings" / "nist-ai-rmf" / "index.html",
-     "path": "/mappings/nist-ai-rmf/", "crumb": "NIST AI RMF mapping", "eyebrow": "BRACE · Standards mapping",
+    {"src": ROOT / "mappings" / "nist-ai-rmf.md", "crumb": "NIST AI RMF mapping", "eyebrow": "BRACE · Standards mapping",
      "desc": "Every NIST AI RMF subcategory mapped to the BRACE checklist items that produce evidence for it.", "cards": False},
-    {"src": ROOT / "mappings" / "iso-iec-42001.md", "out": ROOT / "mappings" / "iso-iec-42001" / "index.html",
-     "path": "/mappings/iso-iec-42001/", "crumb": "ISO/IEC 42001 mapping", "eyebrow": "BRACE · Standards mapping",
+    {"src": ROOT / "mappings" / "iso-iec-42001.md", "crumb": "ISO/IEC 42001 mapping", "eyebrow": "BRACE · Standards mapping",
      "desc": "ISO/IEC 42001 clause headings and Annex A controls mapped to BRACE checklist items.", "cards": False},
-    {"src": ROOT / "mappings" / "mitre-atlas.md", "out": ROOT / "mappings" / "mitre-atlas" / "index.html",
-     "path": "/mappings/mitre-atlas/", "crumb": "MITRE ATLAS mapping", "eyebrow": "BRACE · Standards mapping",
+    {"src": ROOT / "mappings" / "mitre-atlas.md", "crumb": "MITRE ATLAS mapping", "eyebrow": "BRACE · Standards mapping",
      "desc": "Every MITRE ATLAS technique mapped to the BRACE checklist items that prevent or contain it.", "cards": False},
-    {"src": ROOT / "mappings" / "owasp-agentic-top-10.md", "out": ROOT / "mappings" / "owasp-agentic-top-10" / "index.html",
-     "path": "/mappings/owasp-agentic-top-10/", "crumb": "OWASP Agentic Top 10 mapping", "eyebrow": "BRACE · Standards mapping",
+    {"src": ROOT / "mappings" / "owasp-agentic-top-10.md", "crumb": "OWASP Agentic Top 10 mapping", "eyebrow": "BRACE · Standards mapping",
      "desc": "Each OWASP Top 10 for Agentic Applications (2026) risk mapped to BRACE controls and checklist items.", "cards": False},
-    {"src": ROOT / "mappings" / "owasp-mcp-top-10.md", "out": ROOT / "mappings" / "owasp-mcp-top-10" / "index.html",
-     "path": "/mappings/owasp-mcp-top-10/", "crumb": "OWASP MCP Top 10 mapping", "eyebrow": "BRACE · Standards mapping",
+    {"src": ROOT / "mappings" / "owasp-mcp-top-10.md", "crumb": "OWASP MCP Top 10 mapping", "eyebrow": "BRACE · Standards mapping",
      "desc": "Each OWASP MCP Top 10 (2025, beta) risk mapped to BRACE controls and checklist items.", "cards": False},
 ]
+# The link rewriter and the page generator share the same public document routes.
+for page in PAGES:
+    route = base.DOCUMENT_ROUTES[page["src"].relative_to(ROOT).as_posix()]
+    page["path"] = route
+    page["out"] = ROOT / route.strip("/") / "index.html"
+
 
 # Pages that only forward to a section of another page, so old URLs keep working.
 REDIRECTS = [
@@ -149,9 +140,12 @@ def source_coverage(lines: list[str], references: list[str], names: dict[str, st
     """Expand the existing coverage table with titles from its own source inventory."""
     labels = {}
     for line in references:
-        match = re.match(r"^- \*\*(S\d+):\*\* \[([^\]]+)\]", line)
+        match = re.match(r"^- \*\*(S\d+):\*\* (.*)", line)
         if match:
-            labels[match[1]] = match[2]
+            links = re.findall(r"\[[^\]]+\]\([^)]+\)", match[2])
+            if not links or match[1] in labels:
+                raise DocError(f"Invalid source-review reference: {match[1]}")
+            labels[match[1]] = ", ".join(links)
     seen = set()
     expanded = []
     for line in lines:
@@ -173,15 +167,20 @@ def source_coverage(lines: list[str], references: list[str], names: dict[str, st
 
 def render(cfg: dict, names: dict[str, str]) -> str:
     title, pre, secs = split(cfg["src"].read_text(encoding="utf-8"))
+    if cfg["src"] == ROOT / "SOURCE-REVIEW.md":
+        # Match the stable section name even when its displayed item count changes.
+        coverage = [i for i, (name, _) in enumerate(secs) if name.partition(":")[0] == "Review coverage"]
+        if len(coverage) != 1 or "Primary control references" not in dict(secs):
+            raise DocError("Source review needs exactly one coverage section and a reference inventory")
+        index = coverage[0]
+        heading, lines = secs[index]
+        secs[index] = (heading, source_coverage(lines, dict(secs)["Primary control references"], names))
     parts, toc = [], []
     for name, lines in secs:
         slug = base.gh_slug(name)
         m = re.match(r"^([BRACE]) — ", name)
         letter = m.group(1) if m else ""
         aspect = f' data-aspect="{letter}"' if letter else ""
-        if cfg["path"] == "/source-review/" and name == "Review coverage: all 53 items":
-            references = dict(secs)["Primary control references"]
-            lines = source_coverage(lines, references, names)
         body = recipe_cards(lines, names) if cfg["cards"] and letter else base.blocks(lines)
         badge = f'<span class="aletter" aria-hidden="true">{letter}</span>' if letter else ""
         parts.append(f'<section class="doc" id="{slug}"{aspect}><div class="dhead">{badge}<h2>{base.inline(name)}</h2></div>\n{body}\n</section>')

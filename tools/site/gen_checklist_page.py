@@ -37,6 +37,26 @@ class ChecklistError(Exception):
 
 # ---------------------------------------------------------------- inline markdown
 
+DOCUMENT_ROUTES = {
+    "CHECKLIST.md": "/checklist/",
+    "CHECKLIST-VERIFICATION.md": "/verification/",
+    "SELF-ASSESSMENT.md": "/self-assessment/",
+    "otel-conventions.md": "/otel-conventions/",
+    "SOURCE-REVIEW.md": "/source-review/",
+    "ADAPTING-BRACE.md": "/adapting/",
+    "ADOPTION-EXAMPLE.md": "/adoption-example/",
+    "SECURITY-MEASUREMENT.md": "/security-measurement/",
+    "LOCAL-CHECKLIST-TEMPLATE.md": "/local-checklist-template/",
+    "ANTI-PATTERNS.md": "/anti-patterns/",
+    "STARTER.md": "/starter/",
+    "mappings/nist-ai-rmf.md": "/mappings/nist-ai-rmf/",
+    "mappings/iso-iec-42001.md": "/mappings/iso-iec-42001/",
+    "mappings/mitre-atlas.md": "/mappings/mitre-atlas/",
+    "mappings/owasp-agentic-top-10.md": "/mappings/owasp-agentic-top-10/",
+    "mappings/owasp-mcp-top-10.md": "/mappings/owasp-mcp-top-10/",
+}
+
+
 def rewrite_link(target: str) -> str | None:
     """Map a CHECKLIST.md link to an on-site URL, or None to render plain text.
 
@@ -48,27 +68,16 @@ def rewrite_link(target: str) -> str | None:
         return target
     while target.startswith("../"):
         target = target[3:]
-    m = re.match(r"(CHECKLIST|CHECKLIST-VERIFICATION|SELF-ASSESSMENT|otel-conventions|VENDOR-MATRIX|SOURCE-REVIEW|ADAPTING-BRACE|ADOPTION-EXAMPLE|SECURITY-MEASUREMENT|LOCAL-CHECKLIST-TEMPLATE"
-                 r"|mappings/nist-ai-rmf|mappings/iso-iec-42001|mappings/mitre-atlas|mappings/owasp-agentic-top-10|mappings/owasp-mcp-top-10)\.md(?:#(.*))?$", target)
-    if m:
-        page = {"CHECKLIST": "/checklist/", "CHECKLIST-VERIFICATION": "/verification/",
-                "SELF-ASSESSMENT": "/self-assessment/", "otel-conventions": "/otel-conventions/",
-                "VENDOR-MATRIX": "/vendor-matrix/", "SOURCE-REVIEW": "/source-review/",
-                "ADAPTING-BRACE": "/adapting/", "ADOPTION-EXAMPLE": "/adoption-example/",
-                "SECURITY-MEASUREMENT": "/security-measurement/", "LOCAL-CHECKLIST-TEMPLATE": "/local-checklist-template/",
-                "mappings/nist-ai-rmf": "/mappings/nist-ai-rmf/", "mappings/iso-iec-42001": "/mappings/iso-iec-42001/",
-                "mappings/mitre-atlas": "/mappings/mitre-atlas/",
-                "mappings/owasp-agentic-top-10": "/mappings/owasp-agentic-top-10/",
-                "mappings/owasp-mcp-top-10": "/mappings/owasp-mcp-top-10/"}[m.group(1)]
-        frag = m.group(2) or ""
-        if m.group(1) == "VENDOR-MATRIX":  # folded into the self-assessment
-            return "/self-assessment/#assessing-a-vendor"
-        if m.group(1) == "CHECKLIST":
+    document, _, frag = target.partition("#")
+    if document == "VENDOR-MATRIX.md":  # folded into the self-assessment
+        return "/self-assessment/#assessing-a-vendor"
+    if document in DOCUMENT_ROUTES:
+        if document == "CHECKLIST.md":
             # Aspect anchors on the checklist page are "build-time", not "b--build-time".
             frag = re.sub(r"^[brace]--", "", frag)
             if frag.startswith("priority-gates"):
                 frag = "priority-gates"
-        return page + (f"#{frag}" if frag else "")
+        return DOCUMENT_ROUTES[document] + (f"#{frag}" if frag else "")
     m = re.match(r"guides/([a-z-]+)/index\.html$", target)
     if m:
         return f"/guides/{m.group(1)}/"
